@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Portal</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #85aae6;
+      color: white;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #042e70;
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: white;
+      text-decoration: none;
+      margin-bottom: 10px;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: bold;
+      transition: text-decoration 0.3s;
+    }
+
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+
+    .img-content {
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .img-content img {
+      max-width: 90%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .vision, .vision-content, .main-content {
+      text-align: center;
+      padding: 20px;
+    }
+
+    .vision h1 {
+      color: black;
+    }
+
+    .vision-content h1 {
+      color: black;
+      font-size: 1.5rem;
+    }
+
+    .main-content p {
+      font-size: 1.2rem;
+    }
+
+    /* 🔽 Responsive Styling */
+    @media (max-width: 768px) {
+      .header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links {
+        flex-direction:row;
+        align-items: flex-start;
+        width: 100%;
+        padding-top: 10px;
+      }
+
+      .nav-links a {
+        margin: 5px 0;
+      }
+
+      .vision-content h1 {
+        font-size: 1.1rem;
+      }
+
+      .main-content p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">Student Portal</a>
+    <nav class="nav-links">
+      <a href="register.html">Register</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <div class="img-content">
+    <img src="charusatlogo.jpeg" alt="Charusat Logo">
+  </div>
+
+  <div class="vision">
+    <h1>Our Vision</h1>
+  </div>
+
+  <div class="vision-content">
+    <h1><i>To become a dynamic global institution in a knowledge-driven world through excellence in teaching,<br> research and social contribution.</i></h1>
+  </div>
+
+  <div class="main-content">
+    <p>Welcome to the student portal. Please register or login to continue.</p>
+  </div>
+<footer style="background-color: #042e70; color: white; text-align: center; padding: 20px; margin-top: 40px;">
+  <p>2025 , Student Portal , All rights reserved</p>
+<button onclick="location.href='notfound.html'" style="margin-top: 10px; padding: 10px 20px; background-color: white; color: #042e70; border: none; border-radius: 5px; cursor: pointer;"> <- BACK</button>
+<button onclick="location.href='register.html'" style="margin-top: 10px; padding: 10px 20px; background-color: white; color: #042e70; border: none; border-radius: 5px; cursor: pointer;">NEXT -> </button>
+</footer>
+</body>
+</html>
